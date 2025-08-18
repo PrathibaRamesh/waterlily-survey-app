@@ -1,0 +1,20 @@
+[
+  {
+    "id": "survey_1755480945504_kxg2tjztp",
+    "userId": "user_1755480945417_0ysa0r70u",
+    "responses": "{\"age\":\"30\",\"gender\":\"Female\",\"location\":\"Arkansas\",\"chronic_conditions\":[\"High Blood Pressure\"],\"health_status\":\"Fair\",\"household_size\":\"2\",\"annual_income\":\"$75,000 - $99,999\",\"daily_activities\":[\"Preparing meals\"],\"mobility_assistance\":\"Cane/Walking stick\",\"care_preferences\":\"Adult day care programs\",\"insurance_coverage\":[\"Medicaid\"],\"savings_assets\":\"$50,000 - $99,999\"}",
+    "submittedAt": "2025-08-18T01:35:45.499Z"
+  },
+  {
+    "id": "survey_1755481059868_7w08ip794",
+    "userId": "user_1755481059849_jpqcmssqv",
+    "responses": "{\"age\":\"32\",\"gender\":\"Male\",\"location\":\"Iowa\",\"chronic_conditions\":[\"Heart Disease\"],\"health_status\":\"Very Good\",\"household_size\":\"1\",\"daily_activities\":[\"Housekeeping\"],\"annual_income\":\"$75,000 - $99,999\",\"mobility_assistance\":\"Walker\",\"savings_assets\":\"$50,000 - $99,999\",\"insurance_coverage\":[\"No Insurance\"],\"care_preferences\":\"Live with family member\"}",
+    "submittedAt": "2025-08-18T01:37:39.866Z"
+  },
+  {
+    "id": "survey_1755481575366_bl18n5zy9",
+    "userId": "user_1755481575256_cydpevjks",
+    "responses": "{\"age\":\"4\",\"gender\":\"Female\",\"location\":\"Indiana\",\"chronic_conditions\":[\"Stroke\",\"Cancer\"],\"health_status\":\"Very Good\",\"household_size\":\"4\",\"daily_activities\":[\"None - I am independent\",\"Managing finances\"],\"annual_income\":\"$150,000 - $199,999\",\"mobility_assistance\":\"Cane/Walking stick\",\"care_preferences\":\"Move to assisted living facility\",\"savings_assets\":\"$50,000 - $99,999\",\"insurance_coverage\":[\"Medicaid\",\"Private Insurance\"]}",
+    "submittedAt": "2025-08-18T01:46:15.359Z"
+  }
+]
